@@ -1,0 +1,60 @@
+Uri: https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMuhW.ttf
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\s\kalam\v18\YA9dr0Wd4kDdMuhW.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kalam/v18/YA9Qr0Wd4kDdMtD6GgLL.ttf
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\s\kalam\v18\YA9Qr0Wd4kDdMtD6GgLL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kalam/v18/YA9Qr0Wd4kDdMtDqHQLL.ttf
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\s\kalam\v18\YA9Qr0Wd4kDdMtDqHQLL.ttf
+Content Type: font/ttf
+
+Uri: https://sorry-my-girl.vercel.app/
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\index.htm
+Content Type: text/html
+
+Uri: https://sorry-my-girl.vercel.app/favicon.ico
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\favicon.ico
+Content Type: image/x-icon
+
+Uri: https://sorry-my-girl.vercel.app/gifs/teddy-walking.gif
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\gifs\teddy-walking.gif
+Content Type: image/gif
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/44-93ffb4ebd790e6db.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\44-93ffb4ebd790e6db.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/4bd1b696-1962bfe149af46cd.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\4bd1b696-1962bfe149af46cd.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/684-10400f8cf4f177f1.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\684-10400f8cf4f177f1.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/app/page-8bdc823f05ba46a5.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\app\page-8bdc823f05ba46a5.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/main-app-d9794b1200c643e4.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\main-app-d9794b1200c643e4.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/polyfills-42372ed130431b0a.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\polyfills-42372ed130431b0a.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/chunks/webpack-60d835819e29e072.js
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\chunks\webpack-60d835819e29e072.js
+Content Type: application/javascript
+
+Uri: https://sorry-my-girl.vercel.app/_next/static/css/d39d5dea4908a861.css
+File Name: C:\Downloaded Web Sites\sorry-my-girl.vercel.app\_next\static\css\d39d5dea4908a861.css
+Content Type: text/css
+
